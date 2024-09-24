@@ -4,10 +4,10 @@ Our aim is to develop a web platform that will help reduce the workload of proje
 
 [Product Vision](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Product-Vision)
 
-Functional requirements - High level
+[Functional requirements - High Level ](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Functional-requirements-%E2%80%90-High-level)
 
-Use Cases
+[Use Cases](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases)
 
-Non-Functional requirements
+[Non-Functional requirements](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Non%E2%80%90Functional-requirements)
 
-Project Plan
+[Project Plan](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Project-Plan)
