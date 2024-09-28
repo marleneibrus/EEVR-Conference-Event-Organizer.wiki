@@ -20,6 +20,16 @@
 
 The members of the team are going to communicate using an online group chat/voice calls as well as having real life meet-ups to discuss the project solutions face to face. We are communicating with the customer via e-mails and Zoom, with our first Zoom session taking place on September 25th at 15.00.
 
+## Minutes from first meeting
+
+First meeting with the customer took place on September 25th 15.00 in Zoom. All team members were present, as well as our EEVR primary contact Eva Roosaar. We also recorded the session so we could easily refer back to the thoughts expressed on the topics. During the meeting we discussed topics such as the requirements and wishes for the different pages, the AI system, the ticket system, etc. We were told the pages for the speakers and partners should be link-based so the general public couldn’t reach them. Eva also explained her vision for the AI generated social media posts, which should offer the speakers a chance to conveniently post the generated post in their social media, for example by copying the post. 
+
+She also mentioned that she would like it if the system could send a reminder to the speaker, if they haven’t filled out all the fields before the event, but this functionality is not a necessity. 
+Additionally, Eva suggested the overall design should be similar to the current website design, and she will try to find the previously used resources so we could easily implement similar designs. 
+
+We agreed to continue communicating via emails and occasionally have Zoom meetings when necessary, but we didn’t set up a time for the next one. Eva promised to reach out to the Realiti.Express website developers to ask about different details regarding the website’s current workings, including allowing us to see the current code for the website, and said she’ll let us know what she finds out.
+
+
 # Work process
 
 
