@@ -12,3 +12,14 @@ In addition to the high-level functional requirements, we have provided two of t
 | Preconditions                              | The project manager is logged into the system.                                              |
 | Postconditions                             | The event schedule is saved and can be viewed or edited later.                              |
 | Flows of events for main success scenario  | 1. → Project manager navigates to the Schedule page<br>2. ← The system provides a schedule table<br>3. → Project manager inputs event details (e.g., presentation titles, times, speakers) and saves them<br>4. ← The system retrieves the information and presents visual view of the schedule that can be edited through the visual view or the table |
+
+# UC2 ~ Submit Speaker Information 
+| Title                                      | Value                                                                                       |
+|--------------------------------------------|---------------------------------------------------------------------------------------------|
+| Related Requirements                       | I want to be able to submit my information that’s needed for the event, so that I am well prepared<br>I want to be able to edit my information that is needed for the event, so that I can add or correct information<br>I want to be able to submit and manage my travel details, so that my logistics are handled efficiently|
+| Initiating Actor                           | Speaker                                                                            |
+| Actor’s Goal                               | To input presentation and travel details, edit them if necessary |
+| Participating Actors                       | None                                                                                        |
+| Preconditions                              | Speaker has signed up to the system and is logged in to the system.|
+| Postconditions                             | The event schedule is saved and can be viewed or edited later.                              |
+| Flows of events for main success scenario  | 1. → Speaker navigates to the Speaker Form page<br>2. ← The system provides a presentation form to be filled by the speaker<br>3. → Speaker inputs presentation details (e.g., presentation title, bio, company name, slides) and saves them<br>4. ← The system asks the speaker for confirmation<br>5. ← The system provides a travel and accommodation form to be filled by the speaker<br>6. → Speaker inputs travel and accommodation details<br>7. ← The system asks the speaker for confirmation<br>8. ← The system saves the information to the database |
