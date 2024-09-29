@@ -2,7 +2,7 @@
 
 **Marlene Ibrus**: Lead Programmer, Requirements Engineer, API Specialist, Tester
 
-* Iteration 1: finishing writing functional requirements, creating one use case
+* Iteration 1: finishing writing functional requirements, creating one use case, creating the project scope
 
 **Rahel Pettai**: Lead Requirements Engineer, Front-End Developer, Designer, Tester
 
