@@ -10,7 +10,7 @@
 
 **Pärl Pind**: Project Manager, Requirements Engineer, Full-Stack Developer, Tester
 
-* Iteration 1: creating Wiki base, writing Project Vision, the beginning of Project Plan and customer minutes
+* Iteration 1: creating Wiki base, writing Project Vision, the beginning of Project Plan and customer minutes, writing issues
 
 **Elis Vingisar**: Project Lead, Requirements Engineer, Back-End Developer, Tester
 
