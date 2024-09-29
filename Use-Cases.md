@@ -2,7 +2,7 @@ In addition to the high-level functional requirements, we have provided two of t
 
 
 
-# UC1 ~
+# UC1 ~ Event schedule input and visualization
 | Title                                      | Value                                                                                       |
 |--------------------------------------------|---------------------------------------------------------------------------------------------|
 | Related Requirements                       | I want to be able to input event details into the system, so that I can organize the event schedule efficiently [#26](../issues/26)<br>I want to be able to see a visual representation of the event agenda, so that I can easily understand the flow of the event [#25](../issues/25)<br>I want to be able to update event details in real-time, so that all information is accurate [#27](../issues/27) |
