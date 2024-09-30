@@ -88,6 +88,8 @@ Here is the functionality of the product broken into a set of functional require
 
 ## Won't-have
 * I do not want the system to ask me repetitive questions about my information, so that I can fill in my information quicker.
+  * UC N/A
+  * Issue: N/A
 
 ***
 
@@ -150,6 +152,7 @@ I want to be able to purchase tickets directly from the event page, so that the 
 ## Won't-have
 * I do not need the platform to send me notifications while browsing, so that I can focus on the content of the application.
   * UC N/A
+  * Issue: N/A
 
 
 
