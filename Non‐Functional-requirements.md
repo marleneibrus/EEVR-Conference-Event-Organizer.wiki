@@ -43,22 +43,10 @@ As a user, I want the system to provide meaningful error messages, so that I can
 <br>
 Issue: …
 
-#### Mobile Accessibility
-As a user, I want the platform to be accessible and fully functional on mobile devices, so that I can effectively use the platform on the go, regardless of the device I am using.
-<br>
-Issue: …
-
-<br>
-
 ## Could-have
 
-#### Email Reminders for Speakers
-As a speaker, I want to receive automatic email reminders if my submission is incomplete, so that I can ensure my information is provided on time.
-<br>
-Issue: …
-
-#### Integrated Social Media Sharing
-As a speaker, I want the platform to provide easy sharing options for my AI-generated social media post, so that I can promote my involvement in the event effortlessly.
+#### Mobile Accessibility
+As a user, I want the platform to be accessible and fully functional on mobile devices, so that I can effectively use the platform on the go, regardless of the device I am using.
 <br>
 Issue: …
 
