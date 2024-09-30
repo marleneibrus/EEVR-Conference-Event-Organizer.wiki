@@ -16,7 +16,7 @@ In addition to the high-level functional requirements, we have provided two of t
 # UC2 ~ Submit Speaker Information 
 | Title                                      | Value                                                                                       |
 |--------------------------------------------|---------------------------------------------------------------------------------------------|
-| Related Requirements                       | I want to be able to submit my information that’s needed for the event, so that I am well prepared<br>I want to be able to edit my information that is needed for the event, so that I can add or correct information<br>I want to be able to submit and manage my travel details, so that my logistics are handled efficiently|
+| Related Requirements                       | I want to be able to submit my information that’s needed for the event, so that I am well prepared [#10](../issues/10) [#31](../issues/31) [#30](../issues/30)<br>I want to be able to edit my information that is needed for the event, so that I can add or correct information [#33](../issues/33)<br>I want to be able to submit and manage my travel details, so that my logistics are handled efficiently [#12](../issues/12)|
 | Initiating Actor                           | Speaker                                                                            |
 | Actor’s Goal                               | To input presentation and travel details, edit them if necessary |
 | Participating Actors                       | None                                                                                        |
