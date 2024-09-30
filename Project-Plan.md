@@ -57,62 +57,72 @@ We agreed to continue communicating via emails and occasionally have Zoom meetin
 ## Iteration 2 (3 weeks, 90 h)
 **Goal**: The main goal of this iteration is (i) to implement the core functionality of the speaker submitting their information, (ii) functionality for Signup/Login and sponsorship sales and (iii) detailing requirements.
 ##Actions:
-###Implementing User Stories/Use Cases
-####[Use Case to implement - UC2 ~ Submit Speaker Information](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
-#####Implementing the front-end for the Speaker Form page [#30](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/30)(High priority)(12 h)
-#####Implementing the back-end logic for saving speaker information [#31](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/31)(High priority)(12 h)
-#####Implementing a connection to database for storing speaker information [#32](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/32)(High priority)(1 h)
-#####Implementing a system to remind the speaker to upload missing information [#33](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/33) (Medium priority)(3 h)
-#####Implementing unit testing for Speaker Form backend [#34](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/34) (Medium priority)(4 h)
-####Functionality to implement
-#####Implement Signup/Login [#44](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/44) (Medium priority)[#45](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/45)  (5h)
-#####Implementing a Sponsorship Sales Page (UI + backend) [#35](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/35)[#36](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/36)(High priority)(10h)
-#####Implementing Sponsorship comparisons (UI + backend) [#37](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/37) (Low priority)(3h)
-###Implementing Continuous Integration for building the application and build error handling [#38](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/38) [#39](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/39) (High priority)(6h)
-###Detailing Project Scope and Requirements
-####Detailing Issues necessary for Iteration 3 and 4, making corrections to Issues related to Iteration 2, if necessary [#40](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/40) [#41](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/41) (High priority)(1.5 h)
-####Detailing Project Scope, specifying requirements [#42](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/42) (High priority)(1.5h)
-####Conducting an interview with the client (1h)
-###Implementing unit tests for Signup/Login and sponsorship sales system [#43](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/43) (Medium priority)(8h)
-####Implement Unit Test Reports [#46](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/46) (Low priority)(1.5h)
-###Writing Release notes [#47](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/47)(High priority)(2h)
+*Implementing User Stories/Use Cases
+**[Use Case to implement - UC2 ~ Submit Speaker Information](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
+***Implementing the front-end for the Speaker Form page [#30](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/30)(High priority)(12 h)
+***Implementing the back-end logic for saving speaker information [#31](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/31)(High priority)(12 h)
+***Implementing a connection to database for storing speaker information [#32](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/32)(High priority)(1 h)
+***Implementing a system to remind the speaker to upload missing information [#33](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/33) (Medium priority)(3 h)
+***Implementing unit testing for Speaker Form backend [#34](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/34) (Medium priority)(4 h)
+**Functionality to implement
+***Implement Signup/Login [#44](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/44) (Medium priority)[#45](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/45)  (5h)
+***Implementing a Sponsorship Sales Page (UI + backend) [#35](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/35)[#36](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/36)(High priority)(10h)
+***Implementing Sponsorship comparisons (UI + backend) [#37](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/37) (Low priority)(3h)
+**Implementing Continuous Integration for building the application and build error handling [#38](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/38) [#39](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/39) (High priority)(6h)
+**Detailing Project Scope and Requirements
+***Detailing Issues necessary for Iteration 3 and 4, making corrections to Issues related to Iteration 2, if necessary [#40](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/40) [#41](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/41) (High priority)(1.5 h)
+***Detailing Project Scope, specifying requirements [#42](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/42) (High priority)(1.5h)
+***Conducting an interview with the client (1h)
+**Implementing unit tests for Signup/Login and sponsorship sales system [#43](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/43) (Medium priority)(8h)
+***Implement Unit Test Reports [#46](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/46) (Low priority)(1.5h)
+**Writing Release notes [#47](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/47)(High priority)(2h)
 
 ##Deliverables
-###Creating Speaker Form model (UI + backend)
-###Creating sponsorship sale system (UI + backend)
-###Creating Signup/Login functionality (UI + backend)
-###Continuous Integration reports
-###Unit test reports
-###Project Scope for Iteration 3 and Iteration 4
-###Release notes
+*Creating Speaker Form model (UI + backend)
+*Creating sponsorship sale system (UI + backend)
+*Creating Signup/Login functionality (UI + backend)
+*Continuous Integration reports
+*Unit test reports
+*Project Scope for Iteration 3 and Iteration 4
+*Release notes
 
 ##Iteration 3 (4 weeks, ? h)
 **Goal**: The goal of this iteration is to (i) core functionality related to project manager scheduling events, (ii) automated testing and (iii) additional functional and functional requirements.
 ##Actions:
-###Implementing User Stories/Use Cases (High priority):
-####Implementing the front-end for the Schedule page (12 h)
-####Implementing the back-end logic for Schedule page (12 h)
-####Implementing a connection to CMS for storing speaker information (2 h)
-####Implementing testing
-###Implementing a feedback form (UI + backend) (10 h)
-###Implementing other smaller features (? h)
-###Implementing a CMS (3 h)
-###Implementing and testing non-functional requirements
-###Implementing an AI-powered social media post generating tool (6h)
-###Implementing Automated testing (High priority)
-###Identifying all of the requirements (High priority)(5 h)
-###Clearly defining the scope for Iteration 4
-###Writing release notes
+*Implementing User Stories/Use Cases (High priority):
+**Implementing the front-end for the Schedule page (12 h)
+**Implementing the back-end logic for Schedule page (12 h)
+**Implementing a connection to CMS for storing speaker information (2 h)
+**Implementing testing
+**Implementing a feedback form (UI + backend) (10 h)
+**Implementing other smaller features (? h)
+**Implementing a CMS (3 h)
+**Implementing and testing non-functional requirements
+**Implementing an AI-powered social media post generating tool (6h)
+**Implementing Automated testing (High priority)
+**Identifying all of the requirements (High priority)(5 h)
+**Clearly defining the scope for Iteration 4
+**Writing release notes
 ##Deliverables
-###Event Schedule Input and Visualisation (UI + backend)
-###CMS Implementation & Integration
+*Event Schedule Input and Visualisation (UI + backend)
+*CMS Implementation & Integration
+*Complete scope
+*Test reports
+*Release notes
 
 
 ##Iteration 4 (3 weeks, ? h)
 **Goal:** The goal for this iteration is to deliver a finished product. The goal is to have implemented all of the requirements, create tests for the application, verify non-functional requirements and conduct internal acceptance testing.
 ##Actions:
-###Delivering the final product (High priority)
-####Completing all of the requirements
-###Implementing automated testing
-###Conduct acceptance testing
-###Write release notes
+**Delivering the final product (High priority)
+**Completing all of the requirements
+**Implementing automated testing
+**Conduct acceptance testing
+**Write release notes
+
+##Deliverables:
+*Final product
+*Final functional/non-functional requirements
+*Test reports
+*Test suits
+Release notes
