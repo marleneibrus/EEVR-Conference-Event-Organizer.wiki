@@ -74,10 +74,10 @@ We agreed to continue communicating via emails and occasionally have Zoom meetin
 
 ## Iteration 2 (3 weeks, 90 h)
 **Goal**: The main goal of this iteration is (i) to implement the core functionality of the speaker submitting their information, (ii) functionality for Signup/Login and sponsorship sales and (iii) detailing requirements.
-##Actions:
-*Implementing User Stories/Use Cases
-**[Use Case to implement - UC2 ~ Submit Speaker Information](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
-***Implementing the front-end for the Speaker Form page [#30](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/30)(High priority)(12 h)
+## Actions:
+* Implementing User Stories/Use Cases
+* > [Use Case to implement - UC2 ~ Submit Speaker Information](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
+> > * Implementing the front-end for the Speaker Form page [#30](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/30)(High priority)(12 h)
 ***Implementing the back-end logic for saving speaker information [#31](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/31)(High priority)(12 h)
 ***Implementing a connection to database for storing speaker information [#32](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/32)(High priority)(1 h)
 ***Implementing a system to remind the speaker to upload missing information [#33](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/33) (Medium priority)(3 h)
