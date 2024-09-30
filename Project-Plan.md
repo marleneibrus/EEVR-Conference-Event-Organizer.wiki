@@ -104,7 +104,7 @@ We agreed to continue communicating via emails and occasionally have Zoom meetin
 * Project Scope for Iteration 3 and Iteration 4
 * Release notes
 
-##Iteration 3 (4 weeks, ? h)
+## Iteration 3 (4 weeks, ? h)
 **Goal**: The goal of this iteration is to (i) core functionality related to project manager scheduling events, (ii) automated testing and (iii) additional functional and functional requirements.
 ### Actions:
 * Implementing User Stories/Use Cases (High priority):
