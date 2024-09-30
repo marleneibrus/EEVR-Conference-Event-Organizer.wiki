@@ -24,18 +24,18 @@ Here is the functionality of the product broken into a set of functional require
 ### AI-based Content Generation
 * I want to be able to automatically generate content for social media, so that I can enhance marketing with minimal effort
   * UC N/A
-  * Issue: ...
+  * Issue: [#23](../issues/23)
 
 ### Automated Speaker Scheduling
-* II want to be able to automatically schedule speakers based on their availability and preferences, so that I can save time.
+* I want to be able to automatically schedule speakers based on their availability and preferences, so that I can save time.
   * UC N/A
-  * Issue: ...
+  * Issue: [#32](../issues/32)
 
 ## Could-have
 ### Analytics
 * I want to be able to access analytics, so that I can track event metrics such as ticket sales and attendee engagement
   * UC N/A
-  * Issue: ...
+  * Issue: [#28](../issues/28)
 
 ## Won't have
 * I do not need built-in messaging tools for communicating with speakers or partners, so that we can focus on other core functionalities
@@ -49,40 +49,42 @@ Here is the functionality of the product broken into a set of functional require
 ### Account Creation
 * I want to be able to sign up to the system using third-party platforms(Google, Facebook, etc), so that I can securely access and manage my data
   * UC N/A
-  * Issue: ...
+  * Issue: [#44](../issues/44)
 ### User Authentication
 * I want to be able to log in to the system, so that I can securely access and manage my data
   * UC N/A
+  * Issue: [#19](../issues/19)
 ### Submitting information
 * I want to be able to submit my information that’s needed for the event, so that I am well prepared
-  * 
-  * Issue: ...
+  * [UC 2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
+  * Issue: [#10](../issues/10) [#31](../issues/31) [#30](../issues/30)
 * I want to be able to submit and manage my travel details, so that my logistics are handled efficiently
-  * 
-  * Issue: ...
+  * [UC 2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
+  * Issue: [#12](../issues/12)
 ### Dynamic Information Management
 * I want to be able to edit my information that is needed for the event, so that I can add or correct information
-  * 
+  * [UC 2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
+  * Issue: [#33](../issues/33)
 
 ## Should-have
 ### Notifications for changes
 * I want to be able to get notified if there are any changes made in the schedule that affect me, so that I can be well prepared
   * UC N/A
-  * Issue: ...
+  * Issue: [#13](../issues/13)
 ### Reminders for missing information
 * I want to be able to get reminded to submit necessary information before the event, so that I can easily access them at the event
   * UC N/A
-  * Issue: ...
+  * Issue: [#48](../issues/48)
 
 ## Could-have
 ### Receiving feedback
 * I want to be able to receive feedback from attendees, so that I can improve my future talks
-  * UC ...
-  * Issue: ...
+  * UC N/A
+  * Issue: [#14](../issues/14)
 ### AI-based Content Generation
 * I want to be able to automatically generate content for social media, so that I can promote my presentation with minimal effort
   * UC N/A
-  * Issue: ...
+  * Issue: [#23](../issues/23)
 
 ## Won't-have
 *
@@ -94,35 +96,35 @@ Here is the functionality of the product broken into a set of functional require
 ### Account Creation
 * I want to be able to sign up to the system using third-party platforms(Google, Facebook, etc), so that I can securely access and manage my data
   * UC N/A
-  * Issue: ...
+  * Issue: [#43](../issues/43)
 ### User Authentication
 * I want to be able to log in to the system, so that I can securely access and manage my data
   * UC N/A
-  * Issue: ...
+  * Issue: [#45](../issues/45)
 ### Submitting details
 * I want to be able to submit partnership details, so that my involvement is clearly defined and visible
-  * UC ...
-  * Issue: ...
+  * UC N/A
+  * Issue: [#18](../issues/18)
 ### Choosing partnering options
 * I want to be able to choose from different partnering options for the event, so that I can select the best fit for my needs and budget
-  * UC ...
-  * Issue: ...
+  * UC N/A
+  * Issue: [#16](../issues/16) [#35](../issues/35) [#36](../issues/36)
 
 ## Should-have
 ### Visualise Differences in Partnering Options
 * I want to be able to see the differences between different partnering options for the event, so that I can understand the differences in pricing and benefits of each partnering option
   * UC N/A
-  * Issue: ...
+  * Issue: [#37](../issues/37)
 
 ## Could-have
 ### Custom sponsorship offerings
 * I want to be able to create and manage custom sponsorship offerings, so that I can tailor my involvement to my needs
-  * UC ...
-  * Issue: ...
+  * UC N/A
+  * Issue: [#17](../issues/17)
 ## Won't-have
 * I do not need the platform to handle direct sales of my products, so that we can focus on sponsorship visibility.
   * UC N/A
-  * Issue: ...
+  * Issue: N/A
 
 ***
 
@@ -131,19 +133,19 @@ Here is the functionality of the product broken into a set of functional require
 ### Purchasing tickets
 I want to be able to purchase tickets directly from the event page, so that the process is convenient
   * UC N/A
-  * Issue: ...
+  * Issue: [#20](../issues/20)
 
 ## Should-have
 ### Accessing event schedule
 * I want to be able to view the detailed event schedule, so that I can plan my attendance effectively
   * UC N/A
-  * Issue: ...
+  * Issue: [#21](../issues/21)
 
 ## Could-have
 ### Leaving feedback
 * I want to be able to leave feedback for the event and speaks, so that I can help improve future events
   * UC N/A
-  * Issue: ...
+  * Issue: [#22](../issues/22)
 
 ## Won't-have
 * 
