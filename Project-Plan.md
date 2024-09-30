@@ -51,8 +51,26 @@ We agreed to continue communicating via emails and occasionally have Zoom meetin
 ### What is the definition of DONE on a task?
 - We consider a task “DONE” when it is completely implemented, successfully tested, the code has undergone peer review and approval, all relevant documentation is current, and the customer has confirmed it meets their requirements.
 
-# Scope
+# Scope 
 ## Iteration 1
+**Goal:** The goal of this iteration is to describe the purpose of our product through plans and the necessary requirements.
+## Actions:
+* Creating the Wiki [#1](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/1) (High priority)
+* Writing the product vision [#2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/2) (High priority)
+* Writing functional requirements [#3](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/3) (High priority)
+* Writing use cases [#4](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/4) (High priority)
+* Writing the project plan [#6](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/6) (High priority)
+* Establishing Project structure [#29](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/29) (High priority)
+* Writing non-functional requirements [#5](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/5) (High priority)
+
+## Deliverables
+* Product Vision 
+* Wiki
+* Version Control System
+* Project Plan
+* Non-Functional Requirements Document
+* Functional Requirements Document
+* Use Cases
 
 ## Iteration 2 (3 weeks, 90 h)
 **Goal**: The main goal of this iteration is (i) to implement the core functionality of the speaker submitting their information, (ii) functionality for Signup/Login and sponsorship sales and (iii) detailing requirements.
@@ -72,19 +90,19 @@ We agreed to continue communicating via emails and occasionally have Zoom meetin
 **Detailing Project Scope and Requirements
 ***Detailing Issues necessary for Iteration 3 and 4, making corrections to Issues related to Iteration 2, if necessary [#40](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/40) [#41](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/41) (High priority)(1.5 h)
 ***Detailing Project Scope, specifying requirements [#42](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/42) (High priority)(1.5h)
-***Conducting an interview with the client (1h)
-**Implementing unit tests for Signup/Login and sponsorship sales system [#43](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/43) (Medium priority)(8h)
+*** Conducting an interview with the client (1h)
+** Implementing unit tests for Signup/Login and sponsorship sales system [#43](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/43) (Medium priority)(8h)
 ***Implement Unit Test Reports [#46](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/46) (Low priority)(1.5h)
 **Writing Release notes [#47](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/47)(High priority)(2h)
 
-##Deliverables
-*Creating Speaker Form model (UI + backend)
-*Creating sponsorship sale system (UI + backend)
-*Creating Signup/Login functionality (UI + backend)
-*Continuous Integration reports
-*Unit test reports
-*Project Scope for Iteration 3 and Iteration 4
-*Release notes
+## Deliverables
+* Creating Speaker Form model (UI + backend)
+* Creating sponsorship sale system (UI + backend)
+* Creating Signup/Login functionality (UI + backend)
+* Continuous Integration reports
+* Unit test reports
+* Project Scope for Iteration 3 and Iteration 4
+* Release notes
 
 ##Iteration 3 (4 weeks, ? h)
 **Goal**: The goal of this iteration is to (i) core functionality related to project manager scheduling events, (ii) automated testing and (iii) additional functional and functional requirements.
