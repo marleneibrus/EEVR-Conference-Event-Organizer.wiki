@@ -122,21 +122,21 @@ We agreed to continue communicating via emails and occasionally have Zoom meetin
 * Clearly defining the scope for Iteration 4
 * Writing release notes
 ### Deliverables
-*Event Schedule Input and Visualisation (UI + backend)
-*CMS Implementation & Integration
-*Complete scope
-*Test reports
-*Release notes
+* Event Schedule Input and Visualisation (UI + backend)
+* CMS Implementation & Integration
+* Complete scope
+* Test reports
+* Release notes
 
 
-##Iteration 4 (3 weeks, ? h)
+## Iteration 4 (3 weeks, ? h)
 **Goal:** The goal for this iteration is to deliver a finished product. The goal is to have implemented all of the requirements, create tests for the application, verify non-functional requirements and conduct internal acceptance testing.
 ### Actions:
 * Delivering the final product (High priority)
 * Completing all of the requirements
 * Implementing automated testing
 * Conduct acceptance testing
-* * Write release notes
+* Write release notes
 
 ### Deliverables:
 * Final product
