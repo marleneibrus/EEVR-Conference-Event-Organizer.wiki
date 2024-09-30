@@ -75,14 +75,14 @@ We agreed to continue communicating via emails and occasionally have Zoom meetin
 ## Iteration 2 (3 weeks, 90 h)
 **Goal**: The main goal of this iteration is (i) to implement the core functionality of the speaker submitting their information, (ii) functionality for Signup/Login and sponsorship sales and (iii) detailing requirements.
 ### Actions:
-* ## Implementing User Stories/Use Cases
+* ### Implementing User Stories/Use Cases
 * [Use Case to implement - UC2 ~ Submit Speaker Information](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
 * Implementing the front-end for the Speaker Form page [#30](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/30)(High priority)(12 h)
 * Implementing the back-end logic for saving speaker information [#31](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/31)(High priority)(12 h)
 * Implementing a connection to database for storing speaker information [#32](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/32)(High priority)(1 h)
 * Implementing a system to remind the speaker to upload missing information [#33](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/33) (Medium priority)(3 h)
 * Implementing unit testing for Speaker Form backend [#34](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/34) (Medium priority)(4 h)
-* ## Functionality to implement
+* ### Functionality to implement
 * Implement Signup/Login [#44](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/44) (Medium priority)[#45](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/45)  (5h)
 * Implementing a Sponsorship Sales Page (UI + backend) [#35](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/35)[#36](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/36)(High priority)(10h)
 * Implementing Sponsorship comparisons (UI + backend) [#37](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/37) (Low priority)(3h)
@@ -95,7 +95,7 @@ We agreed to continue communicating via emails and occasionally have Zoom meetin
 * Implement Unit Test Reports [#46](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/46) (Low priority)(1.5h)
 * Writing Release notes [#47](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/47)(High priority)(2h)
 
-## Deliverables
+### Deliverables
 * Creating Speaker Form model (UI + backend)
 * Creating sponsorship sale system (UI + backend)
 * Creating Signup/Login functionality (UI + backend)
