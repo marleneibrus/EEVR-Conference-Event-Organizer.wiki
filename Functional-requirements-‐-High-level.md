@@ -9,20 +9,20 @@ Here is the functionality of the product broken into a set of functional require
   * UC N/A
   * Issue: [#24](../issues/24)
 ### Program Building CMS
-* I want to be able to input event details into the system, so that I can organise the event schedule efficiently.
+* I want to be able to input event details, such as presentation titles, panel discussions, breaks, lunch, dates, times, and locations into the system, so that I can organise the event schedule efficiently.
   * [UC 1](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--event-schedule-input-and-visualization)
   * Issue: [#26](../issues/26)
-* I want to be able to see a visual representation of the event agenda, so that I can easily understand the flow of the event.
+* I want to be able to see a visual representation of the event agenda, such as timeline view, so that I can easily understand the flow of the event.
   * [UC 1](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--event-schedule-input-and-visualization)
   * Issue: [#25](../issues/25)
 ### Dynamic Information Management
-* I want to be able to update event details in real-time, so that all information is accurate.
+* I want to be able to update event details, such as schedule time or changes to the event (e.g. delays, cancellations), in real-time, so that all information is accurate.
   * [UC 1](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--event-schedule-input-and-visualization)
   * Issue: [#27](../issues/27)
 
 ## Should-have
 ### AI-based Content Generation
-* I want to be able to automatically generate content for social media, so that I can enhance marketing with minimal effort.
+* I want to be able to automatically generate content for social media, such as caption for a post, so that I can enhance marketing with minimal effort.
   * UC N/A
   * Issue: [#23](../issues/23)
 
@@ -47,7 +47,7 @@ Here is the functionality of the product broken into a set of functional require
 # As a speaker I want to ...
 ## Must-have
 ### Account Creation
-* I want to be able to sign up to the system using third-party platforms(Google, Facebook, etc), so that I can securely access and manage my data.
+* I want to be able to sign up to the system using third-party platforms (Google, Facebook, etc), so that I can securely access and manage my data.
   * UC N/A
   * Issue: [#44](../issues/44)
 ### User Authentication
@@ -55,14 +55,14 @@ Here is the functionality of the product broken into a set of functional require
   * UC N/A
   * Issue: [#19](../issues/19)
 ### Submitting information
-* I want to be able to submit my information that’s needed for the event, so that I am well prepared.
+* I want to be able to submit my information that’s needed for the event, such as name, photo, presentation details and social media links, so that I am well prepared.
   * [UC 2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
   * Issue: [#10](../issues/10) [#31](../issues/31) [#30](../issues/30)
-* I want to be able to submit and manage my travel details, so that my logistics are handled efficiently.
+* I want to be able to submit my travel details, so that my logistics are handled efficiently.
   * [UC 2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
   * Issue: [#12](../issues/12)
 ### Dynamic Information Management
-* I want to be able to edit my information that is needed for the event, so that I can add or correct information.
+* I want to be able to edit my information that is needed for the event, such as photo, presentation details and social media links, so that I can add or correct information.
   * [UC 2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
   * Issue: [#33](../issues/33)
 
@@ -72,7 +72,7 @@ Here is the functionality of the product broken into a set of functional require
   * UC N/A
   * Issue: [#13](../issues/13)
 ### Reminders for missing information
-* I want to be able to get reminded to submit necessary information before the event, so that I can easily access them at the event.
+* I want to be able to get reminded to submit necessary information before the event, such as presentation details, so that I can easily access them at the event.
   * UC N/A
   * Issue: [#48](../issues/48)
 
@@ -82,7 +82,7 @@ Here is the functionality of the product broken into a set of functional require
   * UC N/A
   * Issue: [#14](../issues/14)
 ### AI-based Content Generation
-* I want to be able to automatically generate content for social media, so that I can promote my presentation with minimal effort.
+* I want to be able to automatically generate content for social media, such as caption for a post, so that I can promote my presentation with minimal effort.
   * UC N/A
   * Issue: [#23](../issues/23)
 
