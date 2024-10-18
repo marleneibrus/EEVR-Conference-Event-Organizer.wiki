@@ -5,14 +5,14 @@ Here is the functionality of the product broken into a set of functional require
 # As a (project) manager I want to …
 ## Must-have
 ### User Authentication
-* I want to be able to log in to the system, so that I can securely access and manage event data.
+* I want to be able to log in to the system with username and password, so that I can securely access and manage event data.
   * UC N/A
   * Issue: [#24](../issues/24)
 ### Program Building CMS
 * I want to be able to input event details, such as presentation titles, panel discussions, breaks, lunch, dates, times, and locations into the system, so that I can organise the event schedule efficiently.
   * [UC 1](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--event-schedule-input-and-visualization)
   * Issue: [#26](../issues/26)
-* I want to be able to see a visual representation of the event agenda, such as timeline view, so that I can easily understand the flow of the event.
+* I want to be able to see a visual representation of the event agenda, such as a timeline view, so that I can easily understand the flow of the event.
   * [UC 1](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--event-schedule-input-and-visualization)
   * Issue: [#25](../issues/25)
 ### Dynamic Information Management
@@ -26,16 +26,15 @@ Here is the functionality of the product broken into a set of functional require
   * UC N/A
   * Issue: [#23](../issues/23)
 
-### Automated Speaker Scheduling
-* I want to be able to automatically schedule speakers based on their availability and preferences, so that I can save time.
-  * UC N/A
-  * Issue: [#32](../issues/32)
-
 ## Could-have
 ### Analytics
 * I want to be able to access analytics, so that I can track event metrics such as ticket sales and attendee engagement.
   * UC N/A
   * Issue: [#28](../issues/28)
+### Automated Speaker Scheduling
+* I want to be able to automatically schedule speakers based on their availability and preferences, so that I can save time.
+  * UC N/A
+  * Issue: [#32](../issues/32)
 
 ## Won't have
 * I do not need built-in messaging tools for communicating with speakers or partners, so that we can focus on other core functionalities.
@@ -58,7 +57,7 @@ Here is the functionality of the product broken into a set of functional require
 * I want to be able to submit my information that’s needed for the event, such as name, photo, presentation details and social media links, so that I am well prepared.
   * [UC 2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
   * Issue: [#10](../issues/10) [#31](../issues/31) [#30](../issues/30)
-* I want to be able to submit my travel details, so that my logistics are handled efficiently.
+* I want to be able to submit my travel details (e.g., arrival dates, accommodation etc.), so that my logistics are handled efficiently.
   * [UC 2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
   * Issue: [#12](../issues/12)
 ### Dynamic Information Management
@@ -68,7 +67,7 @@ Here is the functionality of the product broken into a set of functional require
 
 ## Should-have
 ### Notifications for changes
-* I want to be able to get notified if there are any changes made in the schedule that affect me, so that I can be well prepared.
+* I want to be able to get notified if there are any changes made in the schedule that affect me (e.g., speaker's presentation time is changed), so that I can be well prepared.
   * UC N/A
   * Issue: [#13](../issues/13)
 ### Reminders for missing information
@@ -78,10 +77,10 @@ Here is the functionality of the product broken into a set of functional require
 
 ## Could-have
 ### Receiving feedback
-* I want to be able to receive feedback from attendees, so that I can improve my future talks.
+* I want to be able to receive feedback from attendees (e.g., satisfaction, future speaker requests, rating for event organization etc.), so that I can improve my future talks.
   * UC N/A
   * Issue: [#14](../issues/14)
-### AI-based Content Generation
+### Generating a social media post
 * I want to be able to automatically generate content for social media, such as caption for a post, so that I can promote my presentation with minimal effort.
   * UC N/A
   * Issue: [#23](../issues/23)
@@ -95,14 +94,6 @@ Here is the functionality of the product broken into a set of functional require
 
 # As a partner I want to ...
 ## Must-have
-### Account Creation
-* I want to be able to sign up to the system using third-party platforms(Google, Facebook, etc), so that I can securely access and manage my data.
-  * UC N/A
-  * Issue: [#43](../issues/43)
-### User Authentication
-* I want to be able to log in to the system, so that I can securely access and manage my data.
-  * UC N/A
-  * Issue: [#45](../issues/45)
 ### Submitting details
 * I want to be able to submit partnership details, so that my involvement is clearly defined and visible.
   * UC N/A
