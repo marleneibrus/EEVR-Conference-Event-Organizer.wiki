@@ -29,6 +29,9 @@ Additionally, Eva suggested the overall design should be similar to the current 
 
 We agreed to continue communicating via emails and occasionally have Zoom meetings when necessary, but we didn’t set up a time for the next one. Eva promised to reach out to the Realiti.Express website developers to ask about different details regarding the website’s current workings, including allowing us to see the current code for the website, and said she’ll let us know what she finds out.
 
+## Minutes from the second meeting
+
+The second meeting with the customer took place on October 4th at 12.00 in Zoom. The meeting was quite brief, as our team clarified when we would get access to the Realiti.Express website code. We received the zip file with the code as well as the contact info for the website developer later that day. During the Zoom meeting, we also discussed the plans for the speaker page and pondered over different solutions for how the speakers should access the page. Further questions were later sent over email.
 
 # Work process
 
