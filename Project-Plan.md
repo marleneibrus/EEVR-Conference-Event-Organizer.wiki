@@ -18,7 +18,7 @@
 
 # Communication means
 
-The members of the team are going to communicate using an online group chat/voice calls as well as having real life meet-ups to discuss the project solutions face to face. We are communicating with the customer via e-mails and Zoom, with our first Zoom session taking place on September 25th at 15.00.
+The members of the team are going to communicate using an online group chat/voice calls as well as having weekly real life meet-ups to discuss the project solutions face to face. We are communicating with the customer via e-mails and Zoom, with our first Zoom session taking place on September 25th at 15.00. Zoom sessions with the customer are happening every 2-3 weeks, with our second meeting taking place on October 4th at 12.00.
 
 ## Minutes from first meeting
 
