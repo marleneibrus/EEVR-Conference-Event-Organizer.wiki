@@ -3,6 +3,7 @@ In addition to the high-level functional requirements, we have provided two of t
 
 
 # UC1 ~ Input and Update Event Details with Visual Agenda
+[UI Mockup](https://www.figma.com/proto/ybnIgLEfD9TVOC4lOmIruX/Realiti.express-prototype?node-id=50-243&node-type=frame&t=ALenpiXIdC8d14HX-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=50%3A243&show-proto-sidebar=1)
 | **Title** | Value |
 | --- | --- |
 | **Related Requirements** | I want to be able to input event details, such as presentation titles, panel discussions, breaks, lunch, dates, times, and locations into the system, so that I can organize the event schedule efficiently. [#26](../issues/26) <br> I want to be able to see a visual representation of the event agenda, such as a timeline view, so that I can easily understand the flow of the event. [#25](../issues/25) <br> I want to be able to update event details, such as schedule time or changes to the event (e.g. delays, cancellations), in real-time, so that all information is accurate. [#27](../issues/27) |
@@ -21,6 +22,7 @@ In addition to the high-level functional requirements, we have provided two of t
 
 
 # UC2 ~ Submit Speaker Information 
+[UI Mockup](https://www.figma.com/proto/ybnIgLEfD9TVOC4lOmIruX/Realiti.express-prototype?node-id=29-80&node-type=frame&t=dBH1NgaRlemSzFtj-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=29%3A80&show-proto-sidebar=1)
 | **Title** | Value |
 | --- | --- |
 | **Related Requirements** | I want to be able to submit my information that’s needed for the event, so that I am well prepared. [10](../issues/10) [#31](../issues/31) [#30](../issues/30) <br> I want to be able to edit my information that is needed for the event, so that I can add or correct information. [#33](../issues/33) <br> I want to be able to submit and manage my travel details, so that my logistics are handled efficiently. [#12](../issues/12) |
@@ -143,6 +145,7 @@ In addition to the high-level functional requirements, we have provided two of t
 
 
 # UC9 ~ Managing Partnership Options
+[UI Mockup](https://www.figma.com/proto/ybnIgLEfD9TVOC4lOmIruX/Realiti.express-prototype?node-id=46-97&node-type=frame&t=dBH1NgaRlemSzFtj-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=46%3A97&show-proto-sidebar=1)
 | **Title** | Value |
 | --- | --- |
 | **Related Requirements** | I want to be able to choose from different partnering options for the event, so that I can select the best fit for my needs and budget. [#16](../issues/16) [#35](../issues/35) [#36](../issues/36) <br> I want to be able to see the differences between different partnering options for the event, so that I can understand the differences in pricing and benefits of each partnering option. [#37](../issues/37) <br> I want to be able to submit partnership details, so that my involvement is clearly defined and visible. [#18](../issues/18) |
