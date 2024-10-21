@@ -181,7 +181,7 @@ The second meeting with the customer took place on October 4th at 12.00 in Zoom.
         * Implementing notifications if the speaker form is not filled out properly [#48](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/48) (6h)
         * Implementing testing [#72](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/72) (4h)
     * [UC11 ~ Purchasing Tickets](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc11--purchasing-tickets)
-        * Sale system for the attendees (UI + backend) [#84](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/84) (14h)
+        * Sale system for the attendees (UI + backend) [#20](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/20) [#84](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/84) (14h)
         * Implementing testing [#74](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/74) (4h)
     * [UC13 ~ Leaving Feedback For The Event](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc13--leaving-feedback-for-the-event)
         * Implementing a feedback form (UI + backend) [#22](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/22) (10 h)
