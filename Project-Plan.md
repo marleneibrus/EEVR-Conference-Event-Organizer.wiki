@@ -120,7 +120,7 @@ The second meeting with the customer took place on October 4th at 12.00 in Zoom.
 
 ### Actions:
 * Implementing User Stories/Use Cases 
-    * [UC 1 ~ Event schedule input and visualization](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--input-and-update-event-details-with-visual-agenda)
+    * [UC1 ~ Input and Update Event Details with Visual Agenda](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--input-and-update-event-details-with-visual-agenda)
         * Implementing the front-end for the Schedule page [#26](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/26) [#27](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/27) (12 h)
         * Implementing the back-end logic for Schedule page [#82](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/82)(12 h)
         * Implementing a CMS [#25](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/25) (6 h)
