@@ -101,7 +101,8 @@ The second meeting with the customer took place on October 4th at 12.00 in Zoom.
 * Detailing Project Scope and Requirements
     * Detailing Issues necessary for Iteration 3 and 4, making corrections to Issues related to Iteration 2, if necessary [#40](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/40) [#41](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/41) (High priority)(1.5h estimated, 3h actual)
     * Detailing Project Scope, specifying requirements [#7](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/7) [#42](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/42) [#57](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/57) (High priority)(3h estimated, 4h actual)
-    *  Conducting an interview with the client (1h estimated and actual)
+    * Writing detailed requirements and use case acceptance tests [#58](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/58) (3h estimated, 6h actual)
+    * Conducting an interview with the client (1h estimated and actual)
 * Writing Release notes [#47](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/47)(High priority)(2h estimated and actual)
 
 ### Deliverables
@@ -109,6 +110,7 @@ The second meeting with the customer took place on October 4th at 12.00 in Zoom.
 * Creating Partner Form base (UI)
 * Continuous Integration reports
 * Unit test reports
+* Detailed requirements with use case acceptance tests
 * Project Scope for Iteration 3 and Iteration 4 
 * Release notes
 
