@@ -89,15 +89,15 @@ The second meeting with the customer took place on October 4th at 12.00 in Zoom.
 ### Actions:
 * ### Implementing User Stories/Use Cases
     * [Use Case to implement - UC2 ~ Submit Speaker Information](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
-        * Implementing the front-end for the Speaker Form page #9 #10 [#30](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/30) (12 h estimated and actual)
+        * Implementing the front-end for the Speaker Form page [ #9](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/9) [ #10](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/10) [#30](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/30) (12 h estimated and actual)
         * Implementing the back-end logic for saving speaker information [#31](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/31) (12 h estimated, 13h actual)
         * Implementing a connection to database for storing speaker information [#32](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/32) (3h estimated, 4h actual)
         * Implementing unit testing for Speaker Form backend [#34](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/34) (4 h estimated and actual)
     * ### Functionality to implement
-        * Implementing a Partner Page (UI) #15 #18 (5h estimated and actual)
-        * Implementing tests for the Partner page #61 ( 3h estimated and actual)
-* Implementing Continuous Integration for building the application and error handling #38 (3h estimated, 4h actual)
-    * Deploying the build on a server #39 (2h estimated, 4h actual)
+        * Implementing a Partner Page (UI) [#15](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/15) [#18](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/18) (5h estimated and actual)
+        * Implementing tests for the Partner page [#61](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/61) ( 3h estimated and actual)
+* Implementing Continuous Integration for building the application and error handling [#38](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/38) (3h estimated, 4h actual)
+    * Deploying the build on a server [#39](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/39) (2h estimated, 4h actual)
 * Detailing Project Scope and Requirements
     * Detailing Issues necessary for Iteration 3 and 4, making corrections to Issues related to Iteration 2, if necessary [#40](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/40) [#41](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/41) (High priority)(1.5h estimated, 3h actual)
     * Detailing Project Scope, specifying requirements [#7](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/7) [#42](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/42) [#57](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/57) (High priority)(3h estimated, 4h actual)
@@ -118,38 +118,37 @@ The second meeting with the customer took place on October 4th at 12.00 in Zoom.
 
 ### Actions:
 * Implementing User Stories/Use Cases 
-    * UC 1 ~ Event schedule input and visualization
-        * Implementing the front-end for the Schedule page #25 #26 #27 (12 h)
-        * Implementing the back-end logic for Schedule page (12 h)
-        * Implementing a CMS #25 (6 h)
-        * Implementing a connection to CMS for storing speaker information (2 h)
-        * Implementing testing #65 (3h)
-    * UC3 ~ Signing Up Speaker Account
-        * Implementing Signup #44  #19 (5h)
-        * Implementing testing #43 (1h)
-    * UC4 ~ Logging Into Speaker Account
-        * Implementing Login #45 (5h)
-        * Implementing testing #43 (1h)
-    * UC5 ~ Authenticating Project Manager Account
-        * Implementing Authentication #25 (6h)
-        * Implementing testing #66 (2h)
-    * UC9 ~ Managing Partnership Options
-        * Implementing different partnership options (UI + backend) #37 [#36](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/36) #35 #16 (6h)
-        * Implement testing #61 (3h)
-    * UC10 ~ Customizing Sponsorship Offerings
-        * Option to customize a suitable partnership offering (UI + backend) #36 #35 #17 (8h)
-        * Implement testing #67 (2h)
-    * UC12 ~ Accessing Event Schedule
-        * Implementing the event schedule page for the attendees #21 (6h)
-        * Implement testing #68 (1h)
+    * [UC 1 ~ Event schedule input and visualization](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--input-and-update-event-details-with-visual-agenda)
+        * Implementing the front-end for the Schedule page [#26](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/26) [#27](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/27) (12 h)
+        * Implementing the back-end logic for Schedule page [#82](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/82)(12 h)
+        * Implementing a CMS [#25](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/25) (6 h)
+        * Implementing testing [#65](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/65) (3h)
+    * [UC3 ~ Signing Up Speaker Account](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc3--signing-up-speaker-account)
+        * Implementing Signup [#44](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/44)  [#19](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/19) (5h)
+        * Implementing testing [#43](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/43) (1h)
+    * [UC4 ~ Logging Into Speaker Account](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc4--logging-into-speaker-account)
+        * Implementing Login [#45](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/45)(5h)
+        * Implementing testing [#43](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/43) (1h)
+    * [UC5 ~ Authenticating Project Manager Account](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc5--authenticating-project-manager-account)
+        * Implementing Authentication [#83](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/83) (6h)
+        * Implementing testing [#66](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/66) (2h)
+    * [UC9 ~ Managing Partnership Options](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc9--managing-partnership-options)
+        * Implementing different partnership options (UI + backend) [#37](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/37) [#36](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/36) [#35](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/35) [#16](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/16)(6h)
+        * Implement testing [#61](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/61) (3h)
+    * [UC10 ~ Customizing Sponsorship Offerings](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc10--customizing-sponsorship-offerings)
+        * Option to customize a suitable partnership offering (UI + backend) [#36](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/36) [#35](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/35) [#17](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/17) (8h)
+        * Implement testing [#67](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/67) (2h)
+    * [UC12 ~ Accessing Event Schedule](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc12--accessing-event-schedule)
+        * Implementing the event schedule page for the attendees [#21](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/21) (6h)
+        * Implement testing [#68](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/68) (1h)
 * Implementing other smaller features (7h)
-    * Information editing for speakers #33 (3h)
-    * Travel information form for the speakers #12 (3h)
-* Continuous Integration process continuation #77 (8h)
-* Identifying all of the requirements #78 (5h )
-* Clearly defining the scope for Iteration 4 #78 (2h)
-* Writing release notes #69 (2h)
-* Fixing bugs #64 (6h)
+    * Information editing for speakers [#33](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/33) (3h)
+    * Travel information form for the speakers [#12](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/12) (3h)
+* Continuous Integration process continuation [#77](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/77) (8h)
+* Identifying all of the requirements [#78](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/78) (5h )
+* Clearly defining the scope for Iteration 4 [#78](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/78) (2h)
+* Writing release notes [#69](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/69) (2h)
+* Fixing bugs [#64](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/64) (6h)
 
 ### Deliverables
 * Event Schedule Input and Visualisation (UI + backend)
@@ -170,30 +169,30 @@ The second meeting with the customer took place on October 4th at 12.00 in Zoom.
 
 ### Actions:
 * User Stories / Use Cases to Implement: 
-    * UC6 ~ Generating Content For Social Media with AI
-        * Implementing an AI-powered social media post generating tool #23 (8h)
-        * Implementing testing #70 (3h)
-    * UC7 ~ Notifying Speaker When Schedule Changes
-        * Implementing notifications for the speaker for schedule changes  #13 (6h)
-        * Implementing testing #71 (4h)
-    * UC8 ~ Notifying The Speaker If The Form Isn’t Fulfilled
-        * Implementing notifications if the speaker form is not filled out properly #48 (6h)
-        * Implementing testing #72 (4h)
-    * UC11 ~ Purchasing Tickets
-        * Sale system for the attendees (UI + backend) (14h)
-        * Implementing testing #74 (4h)
-    * UC13 ~ Leaving Feedback For The Event
-        * Implementing a feedback form (UI + backend) #22 (10 h)
-        * Implementing testing #75 (4h)
-    * UC14 ~ Accessing Event Analytics
-        * Implement feedback summaries for the admins (UI + backend) #28 (6h)
-        * Implementing a feedback form for the speakers (UI + backend) #14 (8h)
-        * Implementing testing #76 (6h)
-* Verify non-functional requirements #54 #54 #52 #51 #50 #49 (16h)
-* Continuous Integration process continuation #79 (8h)
-* Writing internal acceptance testing #80 (4h)
-* Writing release notes #73 (1h)
-* Fixing bugs #64 (6h)
+    * [UC6 ~ Generating Content For Social Media with AI](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc6--generating-content-for-social-media-with-ai)
+        * Implementing an AI-powered social media post generating tool [#23](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/23) (8h)
+        * Implementing testing [#70](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/70) (3h)
+    * [UC7 ~ Notifying Speaker When Schedule Changes](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc7--notifying-speaker-when-schedule-changes)
+        * Implementing notifications for the speaker for schedule changes  [#13](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/13) (6h)
+        * Implementing testing [#71](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/71) (4h)
+    * [UC8 ~ Notifying The Speaker If The Form Isn’t Fulfilled](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc8--notifying-the-speaker-if-the-form-isnt-fulfilled)
+        * Implementing notifications if the speaker form is not filled out properly [#48](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/48) (6h)
+        * Implementing testing [#72](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/72) (4h)
+    * [UC11 ~ Purchasing Tickets](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc11--purchasing-tickets)
+        * Sale system for the attendees (UI + backend) [#84](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/84) (14h)
+        * Implementing testing [#74](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/74) (4h)
+    * [UC13 ~ Leaving Feedback For The Event](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc13--leaving-feedback-for-the-event)
+        * Implementing a feedback form (UI + backend) [#22](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/22) (10 h)
+        * Implementing testing [#75](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/75) (4h)
+    * [UC14 ~ Accessing Event Analytics](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc14--accessing-event-analytics)
+        * Implement feedback summaries for the admins (UI + backend) [#28](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/28) (6h)
+        * Implementing a feedback form for the speakers (UI + backend) [#14](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/14) (8h)
+        * Implementing testing [#76](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/76) (6h)
+* Verify non-functional requirements [#54](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/15) [#52](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/52) [#51](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/51) [#50](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/50) [#49](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/49) (16h)
+* Continuous Integration process continuation [#79](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/79) (8h)
+* Writing internal acceptance testing [#80](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/80) (4h)
+* Writing release notes [#73](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/73) (1h)
+* Fixing bugs [#64](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/64) (6h)
 
 
 ### Deliverables:
