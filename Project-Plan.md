@@ -132,7 +132,7 @@ The second meeting with the customer took place on October 4th at 12.00 in Zoom.
         * Implementing Login [#19](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/19) [#45](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/45)(5h)
         * Implementing testing [#43](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/43) (1h)
     * [UC5 ~ Authenticating Project Manager Account](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc5--authenticating-project-manager-account)
-        * Implementing Authentication [#83](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/83) (6h)
+        * Implementing Authentication [#24](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/24) [#83](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/83) (6h)
         * Implementing testing [#66](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/66) (2h)
     * [UC9 ~ Managing Partnership Options](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc9--managing-partnership-options)
         * Implementing different partnership options (UI + backend) [#37](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/37) [#36](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/36) [#35](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/35) [#16](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/16)(6h)
