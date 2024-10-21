@@ -5,12 +5,12 @@ The project roles for our team members are flexible, as we will all be helping e
 **Marlene Ibrus**: Lead Programmer, Requirements Engineer, API Specialist, Tester
 
 * Iteration 1: finishing writing functional requirements and issues, creating one use case, creating the project scope, creating the project structure
-* Iteration 2: Implementing the database, implementing continuous integration, overlooking and adding to the code for the Speaker and Partner pages
+* Iteration 2: Implementing the database, implementing continuous integration, overlooking and adding to the code for the Speaker and Partner pages, completing the tests for the initial pages, writing the release notes
 
 **Rahel Pettai**: Lead Requirements Engineer, Front-End Developer, Designer, Tester
 
 * Iteration 1: writing most functional requirements, creating one use case
-* Iteration 2: Writing the detailed requirements, communicating with the customer and the previous developer,  updating the wiki, creating the UI mockup
+* Iteration 2: Writing the detailed requirements, communicating with the customer and the previous developer,  updating the wiki, creating the UI mockups
 
 **Pärl Pind**: Project Manager, Requirements Engineer, Full-Stack Developer, Tester
 
