@@ -67,8 +67,9 @@ Issue: N/A
 <br>
 
 ### Initial Architectural Choices
-- **Frontend**: Vue.js.
-- **Backend**: Node.js.
-- **Database**: MongoDB.
+- **Frontend**: Next.js, typescript, tailwind css
+- **Backend**: Node.js, typescript
+- **Database**: MongoDB, Prisma
+- **Testing**: Cypress
 - **Hosting**: Veebimajutus.
 - **Authentication**: OAuth 2.0 with JWT (JSON Web Tokens).
