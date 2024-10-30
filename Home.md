@@ -12,3 +12,6 @@ Our aim is to develop a web platform that will help reduce the workload of proje
 
 [Project Plan](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Project-Plan)
 
+
+Slides for the Intermediate Demo Day on 30.10.2024:
+[Demo for Automated Conference_Event Organizing Web System Slides.pptx](https://github.com/user-attachments/files/17576936/Demo.for.Automated.Conference_Event.Organizing.Web.System.Slides.pptx)
