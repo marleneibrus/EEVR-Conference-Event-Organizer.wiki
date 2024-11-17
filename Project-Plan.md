@@ -126,7 +126,7 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
 
 
 ## Iteration 3 (4 weeks,  4 x 30h)
-**Goal**: The goal of this iteration is to (i) implement CMS, (ii) core functionality related to project manager scheduling events, (iii) additional functional and non-functional requirements.
+**Goal**: The goal of this iteration is to (i) implement CMS, (ii) core functionality related to AI generation (iii) identifying the final form of functional and non-functional requirements.
 
 ### Actions:
 * Implementing User Stories/Use Cases 
@@ -144,6 +144,8 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
     * [UC5 ~ Authenticating Project Manager Account](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc5--authenticating-project-manager-account)
         * Implementing Authentication [#24](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/24) [#83](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/83) (6h)
         * Implementing testing [#66](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/66) (2h)
+    * [UC6 ~ Generating Content For Social Media with AI](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc6--generating-content-for-social-media-with-ai)
+        * Implementing an AI-powered social media post generating tool [#23](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/23) (8h estimated, 16h actual)
     * [UC9 ~ Managing Partnership Options](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc9--managing-partnership-options)
         * Implementing different partnership options (UI + backend) [#37](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/37) [#36](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/36) [#35](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/35) [#16](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/16)(6h)
         * Implement testing [#61](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/61) (3h)
@@ -166,8 +168,10 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
 * Event Schedule Input and Visualisation (UI + backend)
 * Completed partner page
 * Signup/Login systems for the speakers and admins
+* AI Social Media Content
 * CMS Implementation & Integration
 * Automated tests
+* Final functional/non-functional requirements
 * Continuous Integration running automated tests
 * Continuous Integration reports
 * Complete scope
@@ -181,8 +185,6 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
 
 ### Actions:
 * User Stories / Use Cases to Implement: 
-    * [UC6 ~ Generating Content For Social Media with AI](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc6--generating-content-for-social-media-with-ai)
-        * Implementing an AI-powered social media post generating tool [#23](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/23) (8h)
         * Implementing testing [#70](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/70) (3h)
     * [UC7 ~ Notifying Speaker When Schedule Changes](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc7--notifying-speaker-when-schedule-changes)
         * Implementing notifications for the speaker for schedule changes  [#13](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/13) (6h)
@@ -210,9 +212,7 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
 ### Deliverables:
 * Functional final product
     * Sale system for the customers
-    * AI Social Media Content
     * Feedback forms
-* Final functional/non-functional requirements
 * Continuous Integration reports
 * Continuous Integration running automated tests
 * Continuous Integration environment able to build, deploy and test the application
