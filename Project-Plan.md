@@ -6,21 +6,25 @@ The project roles for our team members are flexible, as we will all be helping e
 
 * Iteration 1: finishing writing functional requirements and issues, creating one use case, creating the project scope, creating the project structure
 * Iteration 2: Implementing the database, implementing continuous integration, overlooking and adding to the code for the Speaker and Partner pages, completing the tests for the initial pages, writing the release notes
+* Iteration 3: Trying to get Payload system working, writing tests, working on and updating continuous integration, writing the release notes
 
 **Rahel Pettai**: Lead Requirements Engineer, Front-End Developer, Designer, Tester
 
 * Iteration 1: writing most functional requirements, creating one use case
 * Iteration 2: Writing the detailed requirements, communicating with the customer and the previous developer,  updating the wiki, creating the UI mockups
+* Iteration 3: Trying to get Payload system working, communicating with the customer and the previous developer, implementing features to the Partner page, updating UI for the Speaker page
 
 **Pärl Pind**: Project Manager, Requirements Engineer, Full-Stack Developer, Tester
 
 * Iteration 1: creating Wiki base, writing Project Vision, the beginning of Project Plan and customer minutes, writing issues
 * Iteration 2: Writing tests for the initial pages, updating the wiki, writing the scope, writing the use case acceptance tests
+* Iteration 3: Trying to get Payload system working, updating the wiki, implementing the AI social media post generation for the speaker page
 
 **Elis Vingisar**: Project Lead, Requirements Engineer, Back-End Developer, Tester
 
 * Iteration 1: leading mentor and client sessions, writing non-functional requirements and some of Project Plan, creating Issue Tracker
 * Iteration 2: Implementing the initial Speaker and Partner pages for the application, writing the scope, leading the team
+* Iteration 3: Trying to get Payload system working, updating the wiki, implementing the AI social media post generation for the speaker page
 
 # Communication means
 
@@ -38,6 +42,12 @@ We agreed to continue communicating via emails and occasionally have Zoom meetin
 ## Minutes from the second meeting
 
 The second meeting with the customer took place on October 4th at 12.00 in Zoom. The meeting was quite brief, as our team clarified when we would get access to the Realiti.Express website code. We received the zip file with the code as well as the contact info for the website developer later that day. During the Zoom meeting, we also discussed the plans for the speaker page and pondered over different solutions for how the speakers should access the page. Further questions were later sent over email.
+
+## Minutes from the third meeting
+
+(Although meetings for updating the customer have taken place between the minutes detailed in this wiki, as they were short and nothing new was discussed, the minutes for these meetings are not added to the wiki.)
+
+The third meeting with the customer took place on November 13th at 15.15 in Zoom. Our team showcased our progress since the Demo session, including an updated UI for the Speaker page, as well as the progress made with the Partner page. We discussed our different options for the Login/Signup for the Speakers, but decided, that implementing such a feature is not the most important for this project, as access to the Speaker and Partner pages could be through a sent personally to the necessary people. We also agreed that for the rest of Third Iteration, we should prioritize the AI social media post generation. Eva briefly showed us her admin view for the webpage on Payload and gave us more notes on what to improve for the Speaker page (for example, change the upload for picture -> upload of photo). 
 
 # Work process
 
