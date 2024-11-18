@@ -52,10 +52,6 @@ Here is the functionality of the product broken into a set of functional require
 * I want to be able to submit my travel details (e.g., arrival dates, accommodation etc.), so that my logistics are handled efficiently.
   * [UC 2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
   * Issue: [#12](../issues/12)
-### Dynamic Information Management
-* I want to be able to edit my information that is needed for the event, such as photo, presentation details and social media links, so that I can add or correct information.
-  * [UC 2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
-  * Issue: [#33](../issues/33)
 
 ## Should-have
 ### Notifications for changes
