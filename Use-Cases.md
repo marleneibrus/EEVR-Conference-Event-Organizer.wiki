@@ -181,7 +181,7 @@ In addition to the high-level functional requirements, we have provided use case
 # UC11 ~ Leaving Feedback For The Event
 | **Title** | Value |
 | --- | --- |
-| **Related Requirements** | I want to be able to receive feedback from attendees (e.g., satisfaction, future speaker requests, rating for event organization, etc.), so that I can improve my future talks. [#14](../issues/14) <br> I want to be able to leave feedback for the event and presentations, so that I can help improve future events. [#22](../issues/22) |
+| **Related Requirements** | I want to be able to leave feedback for the event and presentations, so that I can help improve future events. [#22](../issues/22) |
 | **Initiating Actor** | Client |
 | **Actor’s Goal** | To be able to leave feedback for the event and presentations. |
 | **Participating Actors** | The System |
