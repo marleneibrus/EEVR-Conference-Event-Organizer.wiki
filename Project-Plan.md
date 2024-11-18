@@ -143,8 +143,8 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
         * Implementing an AI-powered social media post generating tool [#23](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/23) (8h estimated, 16h actual)
         * Implementing testing [#70](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/70) (3h)
     * [UC7 ~ Managing Partnership Options](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc7--managing-partnership-options)
-        * Implementing different partnership options (UI + backend) [#37](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/37) [#36](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/36) [#35](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/35) [#16](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/16)(6h)
-        * Implement testing [#61](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/61) (3h)
+        * Implementing different partnership options (UI + backend) [#37](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/37) [#36](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/36) [#35](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/35) [#16](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/16)(6h estimated, 8h actual)
+        * Implement testing [#61](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/61) (3h estimated, actual 4h)
     * [UC8 ~ Customizing Sponsorship Offerings](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc8--customizing-sponsorship-offerings)
         * Option to customize a suitable partnership offering (UI + backend) [#36](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/36) [#35](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/35) [#17](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/17) (8h)
         * Implement testing [#67](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/67) (2h)
@@ -153,10 +153,10 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
         * Implement testing [#68](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/68) (1h)
 * Implementing other smaller features (7h)
     * Information editing for speakers [#33](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/33) (3h)
-* Continuous Integration process continuation [#39](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/39) [#77](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/77) (10h)
+* Continuous Integration process continuation [#39](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/39) [#77](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/77) (8h)
 * Identifying all of the requirements [#78](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/78) (5h estimated and actual)
 * Clearly defining the scope for Iteration 4 [#78](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/78) (2h estimated and actual)
-* Writing release notes [#69](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/69) (2h)
+* Writing release notes [#69](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/69) (2h estimated and actual)
 * Fixing bugs [#64](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/64) (6h)
 
 ### Deliverables
