@@ -6,7 +6,7 @@ Here is the functionality of the product broken into a set of functional require
 ## Must-have
 ### User Authentication
 * I want to be able to log in to the system with username and password, so that I can securely access and manage event data.
-  * [UC 5](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc5--authenticating-project-manager-account)
+  * [UC 3](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc3--authenticating-project-manager-account)
   * Issue: [#24](../issues/24)
 ### Program Building CMS
 * I want to be able to input event details, such as presentation titles, panel discussions, breaks, lunch, dates, times, and locations into the system, so that I can organise the event schedule efficiently.
