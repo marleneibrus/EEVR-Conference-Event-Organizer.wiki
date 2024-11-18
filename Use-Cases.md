@@ -39,43 +39,8 @@ In addition to the high-level functional requirements, we have provided use case
 
 
 
-# UC3 ~ Signing Up Speaker Account
-| **Title** | Value |
-| --- | --- |
-| **Related Requirements** | I want to be able to sign up to the system using third-party platforms (Google, Facebook, etc.), so that I can securely access and manage my data. [#44](../issues/44) |
-| **Initiating Actor** | Speaker |
-| **Actor’s Goal** | To create an account that could be signed in with. |
-| **Participating Actors** | The system, chosen third-party platform |
-| **Preconditions** | Speaker has access to the website and doesn’t have an account. |
-| **Postconditions** | Speaker has made an account. |
-| **Flows of events for main success scenario** | 1. → Speaker opens the website. <br> 2. → Speaker navigates to the Speaker page. <br> 3. → Speaker clicks on the “Sign Up” link. <br> 4. → Speaker clicks on the “Sign Up with Google” button (or another third-party platform). <br> 5. ← The system sends a request to the third-party platform. <br> 6. ← The system redirects the speaker to the third-party platform’s authentication page. <br> 7. → Speaker enters their credentials on the third-party platform. <br> 8. → Speaker clicks the “Authorize” button. <br> 9. ← The third-party platform sends an authentication token to the system. <br> 10. ← The system receives the authentication token. <br> 11. ← The system creates a new account for the speaker using the token information. <br> 12. ← The system confirms the account creation. <br> 13. ← The system logs the speaker in. <br> 14. ← The system redirects the speaker to the form. |
-| **Alternate flow (Invalid input)** | 7.1.1 → Speaker has previously signed up before with the same third-party platform. <br> 7.1.2 ← The system checks the authentication token. <br> 7.1.3 ← The system identifies that the token is associated with an existing account. <br> 7.1.4 ← The system logs the speaker in using the existing account. <br> 7.1.5 ← The system redirects the speaker to the form. |
-| **Acceptance test cases** | |
-| **Main Success Scenario Tests** | **Initial system state/inputs** <br> Speaker is on the Speaker page. Speaker clicks on the “Sign Up” link and clicks on “Sign Up with Google.” After being redirected to Google’s authentication page, Speaker enters their credentials and clicks the “Authorize” button. <br> **Expected system state/outputs** <br> After the Speaker wishes to sign up with Google, the system sends a request to Google’s authentication page. After the Speaker presses the “Authorize” button, Google sends an authentication token, which is received by the system. A new account for the Speaker is created. The system confirms the new account and logs the Speaker in. The Speaker is redirected to the Speaker Form. |
-| **Invalid Input Scenario tests** | **Initial system state/inputs** <br> Speaker has already signed up before with Google. Speaker is on the Speaker page. Speaker clicks on the “Sign Up” link and clicks on “Sign Up with Google.” After being redirected to Google’s authentication page, Speaker enters their credentials and clicks the “Authorize” button. <br> **Expected system state/outputs** <br> The system identifies that the authentication token is associated with an existing account. The system logs the speaker in using the existing account. The Speaker is redirected to the Speaker Form. |
 
-
-
-
-# UC4 ~ Logging Into Speaker Account
-| **Title** | Value |
-| --- | --- |
-| **Related Requirements** | I want to be able to login to the system with username and password, so that I can securely access and manage my data. [#19](../issues/19) |
-| **Initiating Actor** | Speaker |
-| **Actor’s Goal** | To log in to the speaker account. |
-| **Participating Actors** | The system, chosen third-party platform |
-| **Preconditions** | Speaker has access to the website and has an account, but hasn’t logged in. |
-| **Postconditions** | Speaker has successfully logged in. |
-| **Flows of events for main success scenario** | 1. → Speaker opens the website. <br> 2. → Speaker navigates to the Speaker page. <br> 3. → Speaker clicks on the “Login” link. <br> 4. → Speaker clicks on the “Login with Google” button (or another third-party platform). <br> 5. ← The system sends a request to the third-party platform. <br> 6. ← The system redirects the speaker to the third-party platform’s authentication page. <br> 7. → Speaker enters their credentials on the third-party platform. <br> 8. → Speaker clicks the “Authorize” button. <br> 9. ← The third-party platform sends an authentication token to the system. <br> 10. ← The system receives the authentication token. <br> 11. ← The system compares the received token with existing tokens in the database. <br> 12. ← The system confirms the token matches an existing account. <br> 13. ← The system logs the speaker in. <br> 14. ← The system redirects the speaker to the form. |
-| **Alternate flow (Invalid input)** | 11.1.1 ← The system hasn’t seen the authentication token in the database yet. <br> 11.1.2 ← The system determines that the token does not match any existing account. <br> 11.1.3 ← The system displays an error message indicating that there is no account associated with these credentials. <br> 11.1.4 ← The system prompts the speaker to sign up or use different credentials. |
-| **Acceptance test cases** | |
-| **Main Success Scenario Tests** | **Initial system state/inputs** <br> Speaker is on the Speaker page. Speaker clicks on the “Login” link and clicks on “Login with Google.” After being redirected to Google’s authentication page, Speaker enters their credentials and clicks the “Authorize” button. <br> **Expected system state/outputs** <br> After the Speaker wishes to login with Google, the system sends a request to Google’s authentication page. After the Speaker presses the “Authorize” button, Google sends an authentication token, which is received by the system. The existing account is found in the database. The system confirms the existing account and logs the Speaker in. The Speaker is redirected to the Speaker Form. |
-| **Invalid Input Scenario tests** | **Initial system state/inputs** <br> Speaker has not already signed up with Google. Speaker is on the Speaker page. Speaker clicks on the “Login” link and clicks on “Login with Google.” After being redirected to Google’s authentication page, Speaker enters their credentials and clicks the “Authorize” button. <br> **Expected system state/outputs** <br> The system identifies that the authentication token is not associated with an existing account. The system gives an error message indicating that there is not an existing account with those credentials, prompting the Speaker to use different credentials or to sign up with a new account. |
-
-
-
-
-# UC5 ~ Authenticating Project Manager Account
+# UC3 ~ Authenticating Project Manager Account
 | **Title** | Value |
 | --- | --- |
 | **Related Requirements** | I want to be able to log in to the system with a username and password, so that I can securely access and manage event data. [#24](../issues/24) |
@@ -93,7 +58,7 @@ In addition to the high-level functional requirements, we have provided use case
 
 
 
-# UC6 ~ Generating Content For Social Media with AI
+# UC4 ~ Generating Content For Social Media with AI
 | **Title** | Value |
 | --- | --- |
 | **Related Requirements** | I want to be able to automatically generate content for social media, such as caption for a post, so that I can enhance marketing with minimal effort. [#23](../issues/23) <br> I want to be able to automatically generate content for social media, such as caption for a post, so that I can promote my presentation with minimal effort. [#23](../issues/23) |
@@ -110,7 +75,7 @@ In addition to the high-level functional requirements, we have provided use case
 
 
 
-# UC7 ~ Notifying Speaker When Schedule Changes
+# UC5 ~ Notifying Speaker When Schedule Changes
 | **Title** | Value |
 | --- | --- |
 | **Related Requirements** | I want to be able to get notified if there are any changes made in the schedule that affect me (e.g., speaker's presentation time is changed), so that I can be well prepared. [#13](../issues/13) |
@@ -127,7 +92,7 @@ In addition to the high-level functional requirements, we have provided use case
 
 
 
-# UC8 ~ Notifying The Speaker If The Form Isn't Fulfilled
+# UC6 ~ Notifying The Speaker If The Form Isn't Fulfilled
 | **Title** | Value |
 | --- | --- |
 | **Related Requirements** | I want to be able to get reminded to submit necessary information before the event, such as presentation details, so that I can easily access them at the event. [#48](../issues/48) |
@@ -144,7 +109,7 @@ In addition to the high-level functional requirements, we have provided use case
 
 
 
-# UC9 ~ Managing Partnership Options
+# UC7 ~ Managing Partnership Options
 [UI Mockup](https://www.figma.com/proto/ybnIgLEfD9TVOC4lOmIruX/Realiti.express-prototype?node-id=46-97&node-type=frame&t=dBH1NgaRlemSzFtj-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=46%3A97&show-proto-sidebar=1)
 | **Title** | Value |
 | --- | --- |
@@ -162,7 +127,7 @@ In addition to the high-level functional requirements, we have provided use case
 
 
 
-# UC10 ~ Customizing Sponsorship Offerings
+# UC8 ~ Customizing Sponsorship Offerings
 | **Title** | Value |
 | --- | --- |
 | **Related Requirements** | I want to be able to create and manage custom sponsorship offerings, so that I can tailor my involvement to my needs. [#17](../issues/17) |
@@ -179,7 +144,7 @@ In addition to the high-level functional requirements, we have provided use case
 
 
 
-# UC11 ~ Purchasing Tickets
+# UC9 ~ Purchasing Tickets
 | **Title** | Value |
 | --- | --- |
 | **Related Requirements** | I want to be able to purchase tickets directly from the event page, so that the process is convenient. [#20](../issues/20) |
@@ -196,7 +161,7 @@ In addition to the high-level functional requirements, we have provided use case
 
 
 
-# UC12 ~ Accessing Event Schedule
+# UC10 ~ Accessing Event Schedule
 | **Title** | Value |
 | --- | --- |
 | **Related Requirements** | I want to be able to view the detailed event schedule, so that I can plan my attendance effectively. [#21](../issues/21) |
@@ -213,7 +178,7 @@ In addition to the high-level functional requirements, we have provided use case
 
 
 
-# UC13 ~ Leaving Feedback For The Event
+# UC11 ~ Leaving Feedback For The Event
 | **Title** | Value |
 | --- | --- |
 | **Related Requirements** | I want to be able to receive feedback from attendees (e.g., satisfaction, future speaker requests, rating for event organization, etc.), so that I can improve my future talks. [#14](../issues/14) <br> I want to be able to leave feedback for the event and presentations, so that I can help improve future events. [#22](../issues/22) |
@@ -230,7 +195,7 @@ In addition to the high-level functional requirements, we have provided use case
 
 
 
-# UC14 ~ Accessing Event Analytics
+# UC12 ~ Accessing Event Analytics
 | **Title** | Value |
 | --- | --- |
 | **Related Requirements** | I want to be able to access analytics, so that I can track event metrics such as ticket sales and attendee engagement. [#28](../issues/28) |
