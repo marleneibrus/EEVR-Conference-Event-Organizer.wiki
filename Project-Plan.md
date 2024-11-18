@@ -176,7 +176,7 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
 
 
 ## Iteration 4 (3 weeks, 4 x 30h h)
-**Goal:** The goal for this iteration is to deliver a finished product. The goal is to have implemented all of the requirements, create tests for the application, verify non-functional requirements and conduct internal acceptance testing.
+**Goal:** The goal for this iteration is to deliver a finished product. As the 3rd Iteration brought many errors regarding Payload, our aim for the 4th Iteration is to complete all the use cases left incomplete from these errors. The goal is to have implemented all of the requirements, create tests for the application, verify non-functional requirements and conduct internal acceptance testing.
 
 ### Actions:
 * User Stories / Use Cases to Implement: 
@@ -195,6 +195,18 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
     * [UC12 ~ Accessing Event Analytics](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc12--accessing-event-analytics)
         * Implement feedback summaries for the admins (UI + backend) [#28](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/28) (6h)
         * Implementing testing [#76](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/76) (6h)
+* Fixing problems with Payload, which allows to fully implement previous incomplete use cases from Iteration 3:
+    * [UC1 ~ Input and Update Event Details with Visual Agenda](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--input-and-update-event-details-with-visual-agenda)
+        * Implementing the front-end for the Schedule page [#26](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/26) [#27](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/27) (5h)
+        * Implementing the back-end logic for Schedule page [#82](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/82)(12 h)
+        * Implementing a CMS [#25](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/25) (3h)
+        * Implementing testing [#65](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/65) (3h)
+    * [UC3 ~ Authenticating Project Manager Account](https://github.com/marleneibrus/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc3--authenticating-project-manager-account)
+        * Implementing Authentication [#24](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/24) [#83](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/83) (6h)
+        * Implementing testing [#66](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/66) (2h)
+    * [UC10 ~ Accessing Event Schedule](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc10--accessing-event-schedule)
+        * Implementing the event schedule page for the attendees [#21](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/21) (6h)
+        * Implement testing [#68](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/68) (1h)
 * Verify non-functional requirements [#54](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/54) [#53](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/53) [#52](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/52) [#51](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/51) [#50](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/50) [#49](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/49) (16h)
 * Continuous Integration process continuation [#79](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/79) (8h)
 * Writing internal acceptance testing [#80](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/80) (4h)
@@ -206,6 +218,9 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
 * Functional final product
     * Sale system for the customers
     * Feedback forms
+    * Signup/Login systems for the admins
+    * Event Schedule Input and Visualization (UI + backend)
+* CMS Implementation & Integration
 * Continuous Integration reports
 * Continuous Integration running automated tests
 * Continuous Integration environment able to build, deploy and test the application
