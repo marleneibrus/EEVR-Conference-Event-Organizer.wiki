@@ -194,7 +194,6 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
         * Implementing testing [#75](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/75) (4h)
     * [UC12 ~ Accessing Event Analytics](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc12--accessing-event-analytics)
         * Implement feedback summaries for the admins (UI + backend) [#28](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/28) (6h)
-        * Implementing a feedback form for the speakers (UI + backend) [#14](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/14) (8h)
         * Implementing testing [#76](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/76) (6h)
 * Verify non-functional requirements [#54](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/54) [#53](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/53) [#52](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/52) [#51](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/51) [#50](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/50) [#49](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/49) (16h)
 * Continuous Integration process continuation [#79](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/79) (8h)
