@@ -153,16 +153,16 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
         * Implement testing [#68](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/68) (1h)
 * Implementing other smaller features (7h)
     * Information editing for speakers [#33](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/33) (3h)
-* Continuous Integration process continuation [#77](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/77) (8h)
+* Continuous Integration process continuation [#39](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/39) [#77](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/77) (10h)
 * Identifying all of the requirements [#78](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/78) (5h )
 * Clearly defining the scope for Iteration 4 [#78](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/78) (2h)
 * Writing release notes [#69](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/69) (2h)
 * Fixing bugs [#64](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/64) (6h)
 
 ### Deliverables
-* Event Schedule Input and Visualisation (UI + backend)
+* Event Schedule Input and Visualization (UI + backend)
 * Completed partner page
-* Signup/Login systems for the speakers and admins
+* Signup/Login systems for the admins
 * AI Social Media Content
 * CMS Implementation & Integration
 * Automated tests
