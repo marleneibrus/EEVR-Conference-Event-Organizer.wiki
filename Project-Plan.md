@@ -154,8 +154,8 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
 * Implementing other smaller features (7h)
     * Information editing for speakers [#33](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/33) (3h)
 * Continuous Integration process continuation [#39](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/39) [#77](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/77) (10h)
-* Identifying all of the requirements [#78](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/78) (5h )
-* Clearly defining the scope for Iteration 4 [#78](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/78) (2h)
+* Identifying all of the requirements [#78](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/78) (5h estimated and actual)
+* Clearly defining the scope for Iteration 4 [#78](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/78) (2h estimated and actual)
 * Writing release notes [#69](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/69) (2h)
 * Fixing bugs [#64](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/64) (6h)
 
@@ -199,7 +199,7 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
 * Continuous Integration process continuation [#79](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/79) (8h)
 * Writing internal acceptance testing [#80](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/80) (4h)
 * Writing release notes [#73](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/73) (1h)
-* Fixing bugs [#64](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/64) (6h)
+* Fixing bugs [#90](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/90) (16h)
 
 
 ### Deliverables:
