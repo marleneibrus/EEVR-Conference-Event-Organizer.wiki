@@ -21,16 +21,12 @@ Here is the functionality of the product broken into a set of functional require
   * Issue: [#27](../issues/27)
 
 ## Should-have
-### AI-based Content Generation
-* I want to be able to automatically generate content for social media, such as caption for a post, so that I can enhance marketing with minimal effort.
-  * [UC 6](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc6--generating-content-for-social-media-with-ai)
-  * Issue: [#23](../issues/23)
-
-## Could-have
 ### Analytics
 * I want to be able to access analytics, so that I can track event metrics such as ticket sales and attendee engagement.
   * [UC 14](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc14--accessing-event-analytics)
   * Issue: [#28](../issues/28)
+
+## Could-have
 ### Automated Speaker Scheduling
 * I want to be able to automatically schedule speakers based on their availability and preferences, so that I can save time.
   * UC N/A
@@ -52,6 +48,11 @@ Here is the functionality of the product broken into a set of functional require
 * I want to be able to submit my travel details (e.g., arrival dates, accommodation etc.), so that my logistics are handled efficiently.
   * [UC 2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
   * Issue: [#12](../issues/12)
+
+### AI-based Content Generation
+* I want to be able to automatically generate content for social media, such as caption for a post, so that I can enhance marketing with minimal effort.
+  * [UC 4](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc4--generating-content-for-social-media-with-ai)
+  * Issue: [#23](../issues/23)
 
 ## Should-have
 ### Notifications for changes
