@@ -45,14 +45,6 @@ Here is the functionality of the product broken into a set of functional require
 
 # As a speaker I want to ...
 ## Must-have
-### Account Creation
-* I want to be able to sign up to the system using third-party platforms (Google, Facebook, etc), so that I can securely access and manage my data.
-  * [UC 3](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc3--signing-up-speaker-account)
-  * Issue: [#44](../issues/44)
-### User Authentication
-* I want to be able to log in to the system, so that I can securely access and manage my data.
-  * [UC 4](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc4--logging-into-speaker-account)
-  * Issue: [#19](../issues/19)
 ### Submitting information
 * I want to be able to submit my information that’s needed for the event, such as name, photo, presentation details and social media links, so that I am well prepared.
   * [UC 2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
