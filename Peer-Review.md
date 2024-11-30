@@ -1,4 +1,4 @@
-Here is the peer review for team A5 - Interactive Environment for Online Exhibitions.
+Here is the peer review for team A5 - Interactive Environment for Online Exhibitions. The feedback is based on the end result of the 3rd iteration of the project.
 
 ***
 ## Code Review
