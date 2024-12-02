@@ -7,7 +7,7 @@ The project is nicely structured and even though there are not many comments in 
 
 ### Bugs
 
-When navigating on the pages (if they have exhibitions in opening an existing exhibition or publishing a draft then in the bash occurs the next error:
+When navigating on the pages (e.g when opening an existing exhibition or publishing a draft) then in the bash occurs the next error:
 
 `⨯ src\hooks\useExhibitionIdFromParams.ts (16:11) @ useExhibitionIdFromParams`
 
