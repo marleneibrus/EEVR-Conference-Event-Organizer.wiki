@@ -18,3 +18,5 @@ Slides for the Intermediate Demo Day on 30.10.2024:
 
 
 [Peer Review](https://github.com/marleneibrus/EEVR-Conference-Event-Organizer/wiki/Peer-Review)
+
+[Peer Review Response](https://github.com/marleneibrus/EEVR-Conference-Event-Organizer/wiki/Peer-Review-Response)
