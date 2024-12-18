@@ -20,3 +20,6 @@ Slides for the Intermediate Demo Day on 30.10.2024:
 [Peer Review](https://github.com/marleneibrus/EEVR-Conference-Event-Organizer/wiki/Peer-Review)
 
 [Peer Review Response](https://github.com/marleneibrus/EEVR-Conference-Event-Organizer/wiki/Peer-Review-Response)
+
+Slides for the Final Demo Day on 18.12.2024:
+[Final Demo for Automated Conference_Event Organizing Web System Slides.pptx](https://github.com/user-attachments/files/18185688/Final.Demo.for.Automated.Conference_Event.Organizing.Web.System.Slides.pptx)
