@@ -24,6 +24,6 @@ Slides for the Intermediate Demo Day on 30.10.2024:
 Slides for the Final Demo Day on 18.12.2024:
 [Final Demo for Automated Conference_Event Organizing Web System Slides.pptx](https://github.com/user-attachments/files/18185688/Final.Demo.for.Automated.Conference_Event.Organizing.Web.System.Slides.pptx)
 
-[Internal Acceptance Testing](https://github.com/marleneibrus/EEVR-Conference-Event-Organizer/wiki/Internal Acceptance Testing)
+[Internal Acceptance Testing](https://github.com/marleneibrus/EEVR-Conference-Event-Organizer/wiki/Internal-Acceptance-Testing)
 
 [Project Summary](https://github.com/marleneibrus/EEVR-Conference-Event-Organizer/wiki/Project-Summary)
