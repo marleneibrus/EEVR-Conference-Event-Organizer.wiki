@@ -1,4 +1,3 @@
-# Test
 Due to the small scale of this web system, manual tests are sufficient.
 ## [Browser compatibility Test Table](https://github.com/marleneibrus/EEVR-Conference-Event-Organizer/wiki/Non%E2%80%90Functional-requirements#browser-compatibility)
 Testing browser compatibility with all major browsers (Chrome, Firefox, Edge, Safari).
