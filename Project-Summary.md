@@ -25,6 +25,6 @@
 
     Our customer said she would look into using our features next year, as we are currently very close to the holidays. She expressed excitement over our progress and promised to contact us in case of any extra questions. We have assured the customer that we will be available to answer any future questions regarding our work done on the project and to help out with any possible problems or bugs. 
 
-
-
+Appendix 1 in a word file: 
+[Team Member Summaries.docx](https://github.com/user-attachments/files/18219649/Team.Member.Summaries.docx)
 
