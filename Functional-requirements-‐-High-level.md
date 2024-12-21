@@ -8,6 +8,12 @@ Here is the functionality of the product broken into a set of functional require
 * I want to be able to log in to the system with username and password, so that I can securely access and manage event data.
   * [UC 3](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc3--authenticating-project-manager-account)
   * Issue: [#24](../issues/24)
+### Dynamic Information Management
+* I want to be able to update event details, such as schedule time or changes to the event (e.g. delays, cancellations), in real-time, so that all information is accurate.
+  * [UC 1](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--event-schedule-input-and-visualization)
+  * Issue: [#27](../issues/27)
+
+## Should-have
 ### Program Building CMS
 * I want to be able to input event details, such as presentation titles, panel discussions, breaks, lunch, dates, times, and locations into the system, so that I can organise the event schedule efficiently.
   * [UC 1](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--input-and-update-event-details-with-visual-agenda)
@@ -15,12 +21,6 @@ Here is the functionality of the product broken into a set of functional require
 * I want to be able to see a visual representation of the event agenda, such as a timeline view, so that I can easily understand the flow of the event.
   * [UC 1](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--event-schedule-input-and-visualization)
   * Issue: [#25](../issues/25)
-### Dynamic Information Management
-* I want to be able to update event details, such as schedule time or changes to the event (e.g. delays, cancellations), in real-time, so that all information is accurate.
-  * [UC 1](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--event-schedule-input-and-visualization)
-  * Issue: [#27](../issues/27)
-
-## Should-have
 ### Analytics
 * I want to be able to access analytics, so that I can track event metrics such as ticket sales and attendee engagement.
   * [UC 12](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc12--accessing-event-analytics)
