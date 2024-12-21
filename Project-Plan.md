@@ -7,24 +7,28 @@ The project roles for our team members are flexible, as we will all be helping e
 * Iteration 1: finishing writing functional requirements and issues, creating one use case, creating the project scope, creating the project structure
 * Iteration 2: Implementing the database, implementing continuous integration, overlooking and adding to the code for the Speaker and Partner pages, completing the tests for the initial pages, writing the release notes
 * Iteration 3: Trying to get Payload system working, writing tests, working on and updating continuous integration, writing the release notes
+* Iteration 4: Working on continuous integration, non-functional requirements testing, writing the release notes, working with Payload, writing the project summary
 
 **Rahel Pettai**: Lead Requirements Engineer, Front-End Developer, Designer, Tester
 
 * Iteration 1: writing most functional requirements, creating one use case
 * Iteration 2: Writing the detailed requirements, communicating with the customer and the previous developer,  updating the wiki, creating the UI mockups
 * Iteration 3: Trying to get Payload system working, communicating with the customer and the previous developer, implementing features to the Partner page, updating UI for the Speaker page
+* Iteration 4: Ticket sales system with Stripe, promotional picture generation, implementing features on the Partner page, design modifications, writing the project summary
 
 **Pärl Pind**: Project Manager, Requirements Engineer, Full-Stack Developer, Tester
 
 * Iteration 1: creating Wiki base, writing Project Vision, the beginning of Project Plan and customer minutes, writing issues
 * Iteration 2: Writing tests for the initial pages, updating the wiki, writing the scope, writing the use case acceptance tests
 * Iteration 3: Trying to get Payload system working, updating the wiki, implementing the AI social media post generation for the speaker page
+* Iteration 4: Writing Cypress tests, updating the wiki, improving the AI prompt, writing the project summary, writing Internal Acceptance Testing plan
 
 **Elis Vingisar**: Project Lead, Requirements Engineer, Back-End Developer, Tester
 
 * Iteration 1: leading mentor and client sessions, writing non-functional requirements and some of Project Plan, creating Issue Tracker
 * Iteration 2: Implementing the initial Speaker and Partner pages for the application, writing the scope, leading the team
 * Iteration 3: Trying to get Payload system working, updating the wiki, implementing the AI social media post generation for the speaker page
+* Iteration 4: Setting up structures in Payload, overseeing the project, writing the project summary, working on a possible CMS, improving the pages
 
 # Communication means
 
@@ -160,11 +164,9 @@ The third meeting with the customer took place on November 13th at 15.15 in Zoom
 * Fixing bugs [#64](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/issues/64) (6h estimated, 30h+ actual)
 
 ### Deliverables
-* Event Schedule Input and Visualization (UI + backend)
 * Completed partner page
 * Signup/Login systems for the admins
 * AI Social Media Content
-* CMS Implementation & Integration
 * Automated tests
 * Final functional/non-functional requirements
 * Continuous Integration running automated tests
