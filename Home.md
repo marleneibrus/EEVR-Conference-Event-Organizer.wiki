@@ -27,3 +27,5 @@ Slides for the Final Demo Day on 18.12.2024:
 [Internal Acceptance Testing](https://github.com/marleneibrus/EEVR-Conference-Event-Organizer/wiki/Internal-Acceptance-Testing)
 
 [Project Summary](https://github.com/marleneibrus/EEVR-Conference-Event-Organizer/wiki/Project-Summary)
+
+[Non-Functional requirement testing](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Non%E2%80%90Functional-requirement-testing)
