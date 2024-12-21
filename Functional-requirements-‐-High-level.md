@@ -5,13 +5,9 @@ Here is the functionality of the product broken into a set of functional require
 # As a (project) manager I want to …
 ## Must-have
 ### User Authentication
-* I want to be able to log in to the system with username and password, so that I can securely access and manage event data.
+* I want to be able to log in to the system with email and password, so that I can securely access and manage event data.
   * [UC 3](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc3--authenticating-project-manager-account)
   * Issue: [#24](../issues/24)
-### Dynamic Information Management
-* I want to be able to update event details, such as schedule time or changes to the event (e.g. delays, cancellations), in real-time, so that all information is accurate.
-  * [UC 1](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--event-schedule-input-and-visualization)
-  * Issue: [#27](../issues/27)
 
 ## Should-have
 ### Program Building CMS
@@ -25,6 +21,10 @@ Here is the functionality of the product broken into a set of functional require
 * I want to be able to access analytics, so that I can track event metrics such as ticket sales and attendee engagement.
   * [UC 12](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc12--accessing-event-analytics)
   * Issue: [#28](../issues/28)
+### Dynamic Information Management
+* I want to be able to update event details, such as schedule time or changes to the event (e.g. delays, cancellations), in real-time, so that all information is accurate.
+  * [UC 1](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc1--event-schedule-input-and-visualization)
+  * Issue: [#27](../issues/27)
 
 ## Could-have
 ### Automated Speaker Scheduling
@@ -42,7 +42,7 @@ Here is the functionality of the product broken into a set of functional require
 # As a speaker I want to ...
 ## Must-have
 ### Submitting information
-* I want to be able to submit my information that’s needed for the event, such as name, photo, presentation details and social media links, so that I am well prepared.
+* I want to be able to submit my information that’s needed for the event, such as name, photo, presentation details and email, so that I am well prepared.
   * [UC 2](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc2--submit-speaker-information)
   * Issue: [#10](../issues/10) [#31](../issues/31) [#30](../issues/30)
 * I want to be able to submit my travel details (e.g., arrival dates, accommodation etc.), so that my logistics are handled efficiently.
@@ -110,16 +110,16 @@ I want to be able to purchase tickets directly from the event page, so that the 
   * Issue: [#20](../issues/20)
 
 ## Should-have
-### Accessing event schedule
-* I want to be able to view the detailed event schedule, so that I can plan my attendance effectively.
-  * [UC 10](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc10--accessing-event-schedule)
-  * Issue: [#21](../issues/21)
-
-## Could-have
 ### Leaving feedback
 * I want to be able to leave feedback for the event and presentations, so that I can help improve future events.
   * [UC 11](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc11--leaving-feedback-for-the-event)
   * Issue: [#22](../issues/22)
+
+## Could-have
+### Accessing event schedule
+* I want to be able to view the detailed event schedule, so that I can plan my attendance effectively.
+  * [UC 10](https://github.com/ElisVingisar/EEVR-Conference-Event-Organizer/wiki/Use-Cases#uc10--accessing-event-schedule)
+  * Issue: [#21](../issues/21)
 
 ## Won't-have
 * I do not need the platform to send me notifications while browsing, so that I can focus on the content of the application.
